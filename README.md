@@ -16,7 +16,18 @@ An open-source Windows file manager based on [Rustyfiles](https://github.com/gel
 - Light and dark appearance options.
 - Encrypted file and folder copies with password unlock and two-PIN local recovery.
 
-## Build and install (Windows)
+## Download for Windows (no build tools required)
+
+**[Download File Manager for Windows x64 (53.7 MB ZIP)](https://github.com/Tishan-RK05/File-Manager/raw/refs/heads/main/downloads/FileManager-v1.0.0-beta-Windows-x64-Portable.zip)**
+
+1. Extract the entire ZIP into a folder.
+2. Open `filemanager.exe`. Keep the companion EXEs and DLL beside it.
+
+No Rust, Cargo, Git or Visual Studio Build Tools are needed on the recipient's PC. This portable beta is unsigned and has not been tested on a clean Windows system.
+
+[SHA-256 checksum](downloads/FileManager-v1.0.0-beta-Windows-x64-Portable.zip.sha256)
+
+## Build and install from source (developers)
 
 Prerequisites: the Rust toolchain, Visual Studio C++ Build Tools with the Windows SDK, and Git. See the [upstream build documentation](README-UPSTREAM.md) for further dependency details.
 
@@ -53,3 +64,4 @@ Right-click the encrypted container to unlock into a new directory or reset its 
 File Manager is an independent custom edition of [Rustyfiles](https://github.com/gelenmedya/rustyfiles) by Özer Güzel (gelenmedya) and its contributors. The original MIT licence and copyright notices are retained in [LICENSE](LICENSE). Third-party components retain their respective licences. The upstream documentation is preserved in [README-UPSTREAM.md](README-UPSTREAM.md).
 
 The customised application identifier is `com.tishanrk.filemanager`. This project is not an official Rustyfiles release.
+
